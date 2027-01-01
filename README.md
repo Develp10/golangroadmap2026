@@ -1,4 +1,4 @@
-# 🚀 Golang Roadmap 2026 — продвинутый курс на русском
+# 🚀 Golang Roadmap 2027 — продвинутый курс на русском
 
 ![Go](https://img.shields.io/badge/Go-1.23%2B-00ADD8?logo=go&logoColor=white)
 ![Level](https://img.shields.io/badge/Level-Junior%E2%86%92Staff-success)
@@ -6,7 +6,7 @@
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 ![Lang](https://img.shields.io/badge/Lang-Russian-red)
 
-> **Полная программа для тех, кто хочет в 2026 году писать на Go в продакшене:** от `fmt.Println` до распределённых систем, observability, AI-агентов и масштабирования на миллионы RPS.
+> **Полная программа для тех, кто хочет в 2027 году писать на Go в продакшене:** от `fmt.Println` до распределённых систем, observability, AI-агентов и масштабирования на миллионы RPS.
 
 ---
 
@@ -24,7 +24,7 @@
 - 🤖 **Тем, кто хочет писать AI-инфраструктуру** — модуль 18 специально про это
 
 ### 💡 Чем этот roadmap отличается
-1. **Свежий стек 2026** — generics, fuzzing, structured logging `slog`, OpenTelemetry, eBPF, Wasm, GenAI.
+1. **Свежий стек 2027** — generics, fuzzing, structured logging `slog`, OpenTelemetry, eBPF, Wasm, GenAI.
 2. **Никаких платных курсов** — только бесплатные ресурсы и официальная документация.
 3. **Проект в каждом модуле** — на выходе у вас 19 готовых пет-проектов + 3 крупных капстоуна.
 4. **Главный источник новостей по Go в Telegram** — [@Golang_google](https://t.me/Golang_google) и [папка каналов про Go](https://t.me/addlist/MUtJEeJSxeY2YTFi).
@@ -234,7 +234,7 @@
 - [eBPF Tutorial — Cilium](https://docs.cilium.io/en/stable/bpf/)
 **Проект модуля:** eBPF-программа на Go, считающая TCP-соединения по PID.
 
-### 18. AI & Data Engineering — Go в 2026 ещё и про AI
+### 18. AI & Data Engineering — Go в 2027 ещё и про AI
 **Что изучаем:** [Ollama](https://ollama.com/) клиент на Go, [langchaingo](https://github.com/tmc/langchaingo), RAG (Retrieval Augmented Generation), vector databases (pgvector, Qdrant, Weaviate), streaming-обработка ([benthos](https://www.benthos.dev/)), embeddings, function calling, MCP-серверы на Go.
 **Бесплатные ресурсы:**
 - [langchaingo examples](https://github.com/tmc/langchaingo/tree/main/examples)
@@ -407,7 +407,7 @@
 
 ## 📱 Главный источник новостей по Go (Telegram)
 
-Если вы пишете на Go в 2026 — подпишитесь, это сэкономит часы поиска:
+Если вы пишете на Go в 2027 — подпишитесь, это сэкономит часы поиска:
 
 - 🥇 **[@Golang_google](https://t.me/Golang_google)** — главный русскоязычный канал по Go. Свежие фичи, статьи, разбор PR в Go core, вакансии Middle/Senior, мемы. Это первое, что должно быть в подписках.
 - 📂 **[Папка Telegram «Go-ресурсы»](https://t.me/addlist/MUtJEeJSxeY2YTFi)** — собранная коллекция каналов: новости, чаты по Go, вакансии, материалы для собесов. Добавляется одной кнопкой.
@@ -636,7 +636,7 @@
 **❓ Можно без опыта программирования?**  
 Можно, но будет тяжело. Сначала пройдите [CS50](https://cs50.harvard.edu/) (бесплатно) — базовый CS и алгоритмы.
 
-**❓ Go или Rust в 2026?**  
+**❓ Go или Rust в 2027?**  
 Go — для backend-сервисов, инфраструктуры, AI-агентов. Rust — для systems, embedded, perf-critical. Они не конкуренты. Учите Go, если цель — backend и быстро на работу.
 
 **❓ Нужна ли мат-база?**  
